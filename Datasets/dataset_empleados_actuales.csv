@@ -1,0 +1,101 @@
+﻿ID,Nombre completo,Email,Edad,Genero,Nivel educativo,Estado civil,Departamento,Tipo de contrato,Meses en empresa,Meses en area actual,Fecha contratacion,Salario,Bono alcanzado,Horas laboradas diarias,Distancia casa-trabajo (Km),Satisfaccion laboral,Ambiente laboral,Satisfaccion con jefe,Percepcion de crecimiento,Ausentismo (dias),Calificacion desempeño
+1,Valentina Aguirre,valentina.aguirre.1@empresa.com,38,Hombre,Primaria,Union Libre,Ventas,Tiempo Indefinido,1.5,1.1,17-05-2025,1558839.9,178435.91,6.7,4.8,1,1,2,2,0,3.24
+2,Alfonso Chacón Herrera,alfonso.chacon.herrera.2@empresa.com,40,Mujer,Bachillerato,Divorciado,Agente de citas,Tiempo Indefinido,40.5,30.8,03-03-2022,1455431.86,84522.88,8.2,2.9,3,1,1,4,3,2.44
+3,Beatriz Gutiérrez,beatriz.gutierrez.3@empresa.com,29,Mujer,Primaria,Divorciado,Agente de citas,Prestación de servicios,48.0,3.9,29-03-2020,1482135.66,125727.96,13.1,4.3,2,1,1,2,9,4.94
+4,Omar Orozco López,omar.orozco.lopez.4@empresa.com,45,Hombre,Primaria,Divorciado,Ventas,Prestación de servicios,48.0,7.9,18-06-2021,1494554.14,134035.03,11.6,7.2,1,5,2,5,7,1.65
+5,Vanessa Marina Álvarez,vanessa.marina.alvarez.5@empresa.com,30,Mujer,Bachillerato,Union Libre,PQRS,Tiempo Indefinido,48.0,11.1,22-06-2020,1429920.05,63090.61,8.1,2.9,5,3,2,4,12,4.54
+6,Olga Ruby Riascos Martínez,olga.ruby.riascos.martinez.6@empresa.com,38,Mujer,Bachillerato,Union Libre,Ventas,Prestación de servicios,48.0,35.9,27-06-2020,1509186.77,116706.58,8.9,10.0,2,5,4,1,1,4.44
+7,Jesús Jesús Herrera,jesus.jesus.herrera.7@empresa.com,22,Hombre,Doctorado,Soltero,Ventas,Prestación de servicios,26.9,14.3,16-04-2023,1617715.68,172155.94,6.1,7.5,5,3,3,1,9,2.74
+8,Gloria Ana Martínez,gloria.ana.martinez.8@empresa.com,32,Hombre,Profesional,Casado,Agente de citas,Tiempo Indefinido,17.6,15.3,20-01-2024,1483188.96,127789.9,10.9,2.4,2,5,5,1,10,2.95
+9,Marina Marina Garcés,marina.marina.garces.9@empresa.com,21,Mujer,Profesional,Casado,Ventas,Tiempo Indefinido,47.7,4.2,30-07-2021,1520698.09,13842.5,12.1,7.9,2,4,5,2,8,3.11
+10,Eduardo Andrés Delgado Rojas,eduardo.andres.delgado.rojas.10@empresa.com,37,Mujer,Bachillerato,Casado,PQRS,Prestación de servicios,29.0,28.9,12-02-2023,1553475.61,87620.02,10.1,2.1,2,1,3,1,7,3.35
+11,Marina García,marina.garcia.11@empresa.com,18,Hombre,Primaria,Casado,Ventas,Tiempo Indefinido,48.0,41.3,07-01-2021,1437671.47,47600.93,11.4,2.9,2,5,5,4,7,4.14
+12,Alberto Benítez,alberto.benitez.12@empresa.com,43,Mujer,Bachillerato,Soltero,Ventas,Prestación de servicios,43.9,15.6,21-11-2021,1505720.46,172767.35,6.4,6.9,1,1,4,3,3,1.99
+13,Esther Ortiz Rojas,esther.ortiz.rojas.13@empresa.com,24,Mujer,Bachillerato,Divorciado,Ventas,Prestación de servicios,4.6,1.2,12-02-2025,1608153.12,88626.15,12.9,6.0,1,5,1,1,7,1.67
+14,Martha Ortiz González,martha.ortiz.gonzalez.14@empresa.com,33,Mujer,Bachillerato,Divorciado,Soporte al cliente,Tiempo Indefinido,22.3,8.5,31-08-2023,1620561.77,53040.61,12.3,5.1,4,5,4,2,6,2.19
+15,Elizabeth Astrid Bedoya Rivera,elizabeth.astrid.bedoya.rivera.15@empresa.com,19,Hombre,Profesional,Soltero,Ventas,Prestación de servicios,26.7,13.5,20-04-2023,1594043.98,31486.55,13.7,1.7,2,1,5,1,7,2.62
+16,José Nieto Martínez,jose.nieto.martinez.16@empresa.com,36,Hombre,Primaria,Soltero,Ventas,Prestación de servicios,4.8,4.5,06-02-2025,1464351.84,143238.36,7.9,4.6,3,4,3,1,0,2.83
+17,Aurelio Ramírez Morales,aurelio.ramirez.morales.17@empresa.com,36,Hombre,Primaria,Casado,Agente de citas,Tiempo Indefinido,48.0,44.8,26-01-2020,1599672.83,175854.05,9.0,2.4,5,3,5,5,0,3.67
+18,Antonio Chaparro Acosta,antonio.chaparro.acosta.18@empresa.com,35,Mujer,Primaria,Casado,Ventas,Tiempo Indefinido,5.7,4.3,11-01-2025,1454589.58,56351.25,7.7,4.1,3,5,4,3,1,1.37
+19,Germán David Arteaga Velandia,german.david.arteaga.velandia.19@empresa.com,31,Mujer,Primaria,Soltero,Ventas,Tiempo Indefinido,12.2,7.8,28-06-2024,1475891.05,148246.18,10.4,4.8,1,1,1,2,1,4.34
+20,Javier Martínez Martínez,javier.martinez.martinez.20@empresa.com,36,Hombre,Doctorado,Casado,Ventas,Prestación de servicios,48.0,43.2,14-07-2021,1582724.46,172140.52,13.2,2.9,2,1,3,5,13,4.9
+21,Helena Yenny Díaz García,helena.yenny.diaz.garcia.21@empresa.com,41,Hombre,Bachillerato,Casado,Soporte al cliente,Tiempo Indefinido,25.0,22.0,12-06-2023,1428457.27,147312.89,8.7,9.4,2,3,2,1,12,4.49
+22,Miguel García Giraldo,miguel.garcia.giraldo.22@empresa.com,45,Mujer,Bachillerato,Casado,PQRS,Prestación de servicios,30.4,10.7,30-12-2022,1587607.28,174264.61,7.8,6.9,4,3,3,1,8,2.4
+23,Milena López Valencia,milena.lopez.valencia.23@empresa.com,34,Mujer,Profesional,Soltero,Ventas,Prestación de servicios,45.8,8.3,26-09-2021,1616006.86,53093.27,6.9,4.9,3,4,5,5,3,2.54
+24,Cristian Miguel Pérez,cristian.miguel.perez.24@empresa.com,36,Hombre,Profesional,Soltero,PQRS,Tiempo Indefinido,18.7,9.8,17-12-2023,1584802.17,137371.43,13.5,7.6,2,3,4,1,10,3.49
+25,Cecilia Díaz Restrepo,cecilia.diaz.restrepo.25@empresa.com,39,Hombre,Profesional,Union Libre,Agente de citas,Prestación de servicios,6.3,2.6,22-12-2024,1482631.04,25457.56,9.4,9.5,2,5,5,3,12,3.19
+26,Jhon Torres,jhon.torres.26@empresa.com,18,Mujer,Profesional,Casado,Ventas,Prestación de servicios,9.3,4.4,24-09-2024,1511931.96,42740.28,9.8,9.1,2,1,3,5,10,1.37
+27,Lina Vanessa Duque Quintero,lina.vanessa.duque.quintero.27@empresa.com,42,Hombre,Profesional,Casado,PQRS,Tiempo Indefinido,45.5,1.2,03-10-2021,1472468.51,95027.27,12.8,1.7,4,5,2,4,15,2.6
+28,María Jiménez,maria.jimenez.28@empresa.com,22,Hombre,Primaria,Divorciado,Ventas,Prestación de servicios,48.0,2.5,17-02-2020,1473339.66,169667.27,9.7,8.2,5,5,5,3,14,3.45
+29,Andrés Castaño Moreno,andres.castaño.moreno.29@empresa.com,41,Mujer,Doctorado,Casado,PQRS,Prestación de servicios,35.3,15.9,06-08-2022,1573855.36,167972.58,8.2,8.0,4,2,3,4,2,3.85
+30,Luz Garcés Rengifo,luz.garces.rengifo.30@empresa.com,25,Mujer,Profesional,Union Libre,Soporte al cliente,Tiempo Indefinido,26.1,3.7,08-05-2023,1469752.3,138789.96,11.7,1.6,4,3,5,4,13,1.25
+31,Santiago Dario Castañeda,santiago.dario.castañeda.31@empresa.com,44,Mujer,Doctorado,Soltero,Soporte al cliente,Prestación de servicios,15.0,7.2,06-04-2024,1612048.33,59722.53,9.1,9.0,4,5,5,5,7,2.95
+32,Francisco Daniel Castellanos,francisco.daniel.castellanos.32@empresa.com,26,Mujer,Doctorado,Soltero,Ventas,Prestación de servicios,48.0,34.8,03-09-2020,1591601.13,183908.32,13.8,5.8,4,5,5,1,2,3.57
+33,Andrés Muñoz Mena,andres.muñoz.mena.33@empresa.com,22,Mujer,Bachillerato,Soltero,Ventas,Prestación de servicios,48.0,10.2,29-01-2020,1488869.16,152245.94,9.0,7.8,4,3,1,4,0,4.0
+34,Liliana Villa Rojas,liliana.villa.rojas.34@empresa.com,19,Mujer,Bachillerato,Soltero,PQRS,Tiempo Indefinido,6.8,5.2,07-12-2024,1613422.35,39872.14,6.2,2.4,2,4,1,5,6,2.86
+35,María Blanca Perdomo Luna,maria.blanca.perdomo.luna.35@empresa.com,26,Mujer,Bachillerato,Soltero,PQRS,Tiempo Indefinido,31.2,30.1,08-12-2022,1445119.75,5135.69,8.5,7.1,4,4,2,1,7,1.41
+36,Rafael Sebastián López,rafael.sebastian.lopez.36@empresa.com,42,Mujer,Primaria,Soltero,Ventas,Prestación de servicios,9.6,6.4,14-09-2024,1437291.35,129508.65,6.1,4.8,4,1,4,3,14,3.83
+37,María Elvia Jiménez,maria.elvia.jimenez.37@empresa.com,31,Hombre,Profesional,Divorciado,Ventas,Prestación de servicios,46.2,15.0,13-09-2021,1472599.03,186924.38,8.2,5.1,4,5,5,4,10,1.11
+38,Eliecer César Caicedo,eliecer.cesar.caicedo.38@empresa.com,45,Mujer,Bachillerato,Divorciado,Ventas,Prestación de servicios,48.0,16.4,29-08-2020,1599564.0,140236.75,8.2,1.1,2,1,2,4,15,3.22
+39,José Gómez Sanabria,jose.gomez.sanabria.39@empresa.com,25,Mujer,Doctorado,Divorciado,PQRS,Tiempo Indefinido,10.5,3.2,19-08-2024,1504380.23,48661.03,11.3,4.3,5,5,3,4,10,2.41
+40,Edgar Díaz,edgar.diaz.40@empresa.com,32,Mujer,Profesional,Union Libre,Ventas,Tiempo Indefinido,48.0,15.2,27-07-2020,1572076.21,190175.51,11.5,2.7,4,3,5,5,9,4.92
+41,Fanny Andrea Salazar,fanny.andrea.salazar.41@empresa.com,44,Hombre,Profesional,Casado,Ventas,Prestación de servicios,31.7,0.5,23-11-2022,1530327.02,54862.27,13.8,6.0,2,4,1,1,9,2.88
+42,Maribel Sara Olaya,maribel.sara.olaya.42@empresa.com,32,Mujer,Bachillerato,Soltero,Ventas,Prestación de servicios,48.0,5.6,30-05-2020,1436568.69,98349.31,10.6,7.2,2,2,5,3,2,4.98
+43,Javier Esteban Ruiz,javier.esteban.ruiz.43@empresa.com,21,Mujer,Bachillerato,Divorciado,Ventas,Prestación de servicios,34.3,10.3,04-09-2022,1541205.03,85765.97,10.5,1.5,1,2,2,3,2,1.63
+44,Luis Felipe Hernández Rojas,luis.felipe.hernandez.rojas.44@empresa.com,23,Hombre,Bachillerato,Soltero,Ventas,Prestación de servicios,1.5,0.5,16-05-2025,1469795.25,141391.17,11.6,5.1,2,3,5,2,13,1.46
+45,Jennifer Liceth Jaimes,jennifer.liceth.jaimes.45@empresa.com,25,Hombre,Profesional,Casado,Ventas,Tiempo Indefinido,38.8,30.8,23-04-2022,1542508.81,164848.06,13.4,5.0,4,3,4,3,15,2.75
+46,Alejandra Mayra Torres Navarro,alejandra.mayra.torres.navarro.46@empresa.com,37,Hombre,Doctorado,Union Libre,Agente de citas,Tiempo Indefinido,40.3,3.8,10-03-2022,1615882.22,167191.72,10.6,9.6,3,5,1,2,15,3.08
+47,Alberto Diego Pérez Torres,alberto.diego.perez.torres.47@empresa.com,32,Mujer,Bachillerato,Divorciado,Agente de citas,Prestación de servicios,48.0,46.5,14-10-2020,1517502.08,81669.62,8.6,1.9,2,3,4,4,9,3.65
+48,Karol Rodríguez,karol.rodriguez.48@empresa.com,30,Hombre,Doctorado,Soltero,Ventas,Prestación de servicios,40.2,4.7,11-03-2022,1578009.59,172982.12,12.6,1.0,5,4,4,1,6,3.07
+49,Andrés Martínez,andres.martinez.49@empresa.com,37,Mujer,Doctorado,Soltero,Ventas,Tiempo Indefinido,26.1,24.2,09-05-2023,1511123.22,139650.01,7.0,9.8,5,2,2,3,0,3.21
+50,Magnolia Carolina Delgado,magnolia.carolina.delgado.50@empresa.com,20,Hombre,Primaria,Divorciado,Soporte al cliente,Tiempo Indefinido,11.7,5.9,13-07-2024,1566820.67,101774.4,8.2,8.5,4,2,4,5,4,2.53
+51,Yineth Álvarez,yineth.alvarez.51@empresa.com,37,Hombre,Primaria,Union Libre,PQRS,Prestación de servicios,7.6,2.6,13-11-2024,1581043.48,53434.53,6.0,7.5,5,5,4,2,14,3.15
+52,Antonio William Rodríguez Fernández,antonio.william.rodriguez.fernandez.52@empresa.com,29,Mujer,Doctorado,Divorciado,Soporte al cliente,Tiempo Indefinido,48.0,47.1,14-06-2021,1471261.11,76594.17,12.8,4.7,3,4,4,4,4,2.98
+53,Rosa Olga Álvarez,rosa.olga.alvarez.53@empresa.com,19,Hombre,Profesional,Soltero,Soporte al cliente,Prestación de servicios,10.4,1.1,21-08-2024,1605588.34,3069.52,7.2,8.8,2,1,4,3,10,3.49
+54,Cristina Ligia Rivera Becerra,cristina.ligia.rivera.becerra.54@empresa.com,30,Hombre,Profesional,Divorciado,Soporte al cliente,Prestación de servicios,48.0,41.9,30-10-2020,1430679.82,13684.15,11.0,9.3,2,1,4,1,3,2.77
+55,Eduardo Valencia Correa,eduardo.valencia.correa.55@empresa.com,40,Mujer,Primaria,Soltero,Ventas,Tiempo Indefinido,30.8,9.1,18-12-2022,1498468.22,29113.96,10.2,6.1,2,2,2,1,12,3.48
+56,Ana Diana Suárez,ana.diana.suarez.56@empresa.com,25,Mujer,Bachillerato,Casado,Ventas,Prestación de servicios,48.0,22.1,20-08-2020,1556868.14,179781.71,9.7,3.6,5,2,1,4,11,4.95
+57,Fabio Mario Bejarano,fabio.mario.bejarano.57@empresa.com,27,Mujer,Profesional,Divorciado,PQRS,Tiempo Indefinido,14.9,14.9,08-04-2024,1594167.09,21330.65,9.1,4.2,3,3,1,4,8,1.03
+58,Patricia Liliana Moreno Ocampo,patricia.liliana.moreno.ocampo.58@empresa.com,45,Hombre,Doctorado,Union Libre,PQRS,Tiempo Indefinido,48.0,29.2,07-10-2020,1493964.19,127323.58,11.0,7.1,2,1,1,3,14,1.13
+59,Luz Lucía Cifuentes,luz.lucia.cifuentes.59@empresa.com,29,Hombre,Primaria,Union Libre,Ventas,Prestación de servicios,48.0,8.5,16-12-2020,1449931.96,107881.55,13.8,5.8,3,2,3,4,9,3.99
+60,Carolina Rodríguez Caballero,carolina.rodriguez.caballero.60@empresa.com,28,Hombre,Doctorado,Soltero,Ventas,Tiempo Indefinido,34.7,29.9,24-08-2022,1568343.34,195988.45,13.7,8.2,3,1,4,1,8,3.15
+61,Javier César Meneses,javier.cesar.meneses.61@empresa.com,32,Mujer,Profesional,Divorciado,PQRS,Prestación de servicios,48.0,5.3,08-02-2021,1470264.38,5004.93,13.1,6.1,5,2,1,4,9,3.6
+62,Laura Beatriz Córdoba,laura.beatriz.cordoba.62@empresa.com,21,Hombre,Primaria,Soltero,Ventas,Prestación de servicios,22.9,2.7,12-08-2023,1470460.01,107509.32,9.1,4.3,5,4,5,2,13,3.62
+63,Laura Liseth Granados,laura.liseth.granados.63@empresa.com,44,Mujer,Doctorado,Union Libre,Ventas,Prestación de servicios,11.4,2.6,23-07-2024,1512439.17,47222.53,8.9,9.8,3,5,3,1,12,2.1
+64,Alba Marcela Hoyos,alba.marcela.hoyos.64@empresa.com,21,Mujer,Primaria,Casado,Agente de citas,Tiempo Indefinido,48.0,2.5,23-06-2021,1490201.83,197764.18,12.3,2.8,5,2,5,2,7,2.31
+65,Isabel Tamayo Reyes,isabel.tamayo.reyes.65@empresa.com,22,Hombre,Profesional,Casado,Soporte al cliente,Prestación de servicios,48.0,38.3,02-03-2021,1445485.27,173289.58,7.1,4.2,2,5,3,1,5,2.06
+66,Ingrid Yolima Rodríguez Moreno,ingrid.yolima.rodriguez.moreno.66@empresa.com,22,Mujer,Primaria,Soltero,Ventas,Prestación de servicios,22.2,11.4,04-09-2023,1445310.8,100767.74,13.6,1.4,5,3,4,1,1,4.99
+67,Esperanza María Ramírez,esperanza.maria.ramirez.67@empresa.com,45,Mujer,Doctorado,Soltero,Ventas,Prestación de servicios,48.0,3.6,08-09-2020,1439658.1,121659.48,6.5,3.5,5,5,3,4,9,2.81
+68,Javier Rengifo,javier.rengifo.68@empresa.com,37,Mujer,Primaria,Soltero,Soporte al cliente,Tiempo Indefinido,11.9,5.2,08-07-2024,1601118.2,82762.71,12.6,4.6,1,3,4,3,8,2.5
+69,Edinson Duarte,edinson.duarte.69@empresa.com,22,Mujer,Primaria,Soltero,PQRS,Tiempo Indefinido,25.4,11.0,29-05-2023,1572417.79,74529.37,7.0,1.5,5,5,3,1,13,2.41
+70,Yésica Andrea Ocampo,yesica.andrea.ocampo.70@empresa.com,39,Mujer,Primaria,Union Libre,Agente de citas,Prestación de servicios,48.0,5.1,14-08-2020,1524982.51,30946.04,9.9,8.6,3,5,3,1,8,3.3
+71,Blanca Santos Giraldo,blanca.santos.giraldo.71@empresa.com,43,Mujer,Primaria,Union Libre,Ventas,Prestación de servicios,48.0,33.8,29-01-2020,1485296.94,67964.93,6.0,8.8,5,4,1,2,0,1.37
+72,Esperanza Serna,esperanza.serna.72@empresa.com,34,Hombre,Doctorado,Divorciado,Ventas,Tiempo Indefinido,10.3,3.9,24-08-2024,1567819.19,155367.12,10.5,1.8,1,2,2,5,1,3.7
+73,Nelly Yaneth Pérez,nelly.yaneth.perez.73@empresa.com,26,Mujer,Doctorado,Divorciado,Agente de citas,Prestación de servicios,48.0,13.2,04-10-2020,1574488.63,22763.5,9.4,3.5,5,4,5,3,1,1.88
+74,Rita Castellanos Ramírez,rita.castellanos.ramirez.74@empresa.com,37,Hombre,Primaria,Casado,Ventas,Tiempo Indefinido,38.3,29.4,08-05-2022,1576332.18,57889.43,7.0,5.5,4,2,2,4,7,3.0
+75,Andrés Nieto Sánchez,andres.nieto.sanchez.75@empresa.com,44,Mujer,Primaria,Divorciado,Soporte al cliente,Tiempo Indefinido,9.9,4.4,07-09-2024,1515450.85,15572.52,8.5,4.9,4,4,3,1,12,1.08
+76,Estela Palacios,estela.palacios.76@empresa.com,28,Hombre,Doctorado,Union Libre,Ventas,Tiempo Indefinido,48.0,11.8,21-08-2020,1541274.26,104792.51,9.2,3.8,3,2,3,2,2,3.04
+77,José Maldonado Márquez,jose.maldonado.marquez.77@empresa.com,21,Hombre,Profesional,Union Libre,PQRS,Tiempo Indefinido,48.0,11.4,14-06-2020,1452788.84,39454.36,10.8,7.8,1,2,4,4,14,3.72
+78,María Mirian Londoño,maria.mirian.londoño.78@empresa.com,36,Mujer,Profesional,Casado,Ventas,Prestación de servicios,40.7,18.1,25-02-2022,1484064.09,54934.73,6.4,5.6,3,4,4,1,1,2.47
+79,Enrique Mejía,enrique.mejia.79@empresa.com,27,Hombre,Primaria,Divorciado,Ventas,Tiempo Indefinido,7.0,3.2,03-12-2024,1585463.18,130367.49,8.6,5.3,2,1,4,1,10,4.93
+80,Flor López,flor.lopez.80@empresa.com,20,Hombre,Primaria,Casado,PQRS,Prestación de servicios,47.5,24.9,05-08-2021,1545461.08,72779.59,13.3,4.5,3,5,1,3,2,2.32
+81,Lucía Cerón,lucia.ceron.81@empresa.com,35,Mujer,Profesional,Union Libre,PQRS,Tiempo Indefinido,24.3,8.2,01-07-2023,1540047.9,28285.68,8.8,9.7,4,2,5,1,9,3.24
+82,Miguel Jesús Villamizar Castro,miguel.jesus.villamizar.castro.82@empresa.com,38,Mujer,Bachillerato,Soltero,Agente de citas,Prestación de servicios,21.9,11.2,12-09-2023,1427146.11,61773.21,13.6,4.1,4,2,2,2,4,1.31
+83,Cristina Leidy García,cristina.leidy.garcia.83@empresa.com,45,Hombre,Primaria,Union Libre,Soporte al cliente,Tiempo Indefinido,47.9,28.6,24-07-2021,1454350.55,36169.19,11.5,6.6,2,4,1,4,11,3.71
+84,Mary María Moreno Arango,mary.maria.moreno.arango.84@empresa.com,25,Mujer,Profesional,Divorciado,Ventas,Tiempo Indefinido,48.0,14.9,28-11-2020,1585224.77,93803.12,12.7,4.3,5,4,4,3,12,3.01
+85,Bernardo González,bernardo.gonzalez.85@empresa.com,31,Hombre,Bachillerato,Casado,Soporte al cliente,Tiempo Indefinido,36.5,23.4,02-07-2022,1598323.39,110908.15,6.8,8.6,1,3,1,2,8,2.8
+86,Ignacio Francisco Henao,ignacio.francisco.henao.86@empresa.com,34,Hombre,Doctorado,Soltero,Soporte al cliente,Tiempo Indefinido,48.0,39.2,28-02-2020,1600425.95,186094.39,9.3,4.6,3,2,4,1,11,1.9
+87,Luis Mauricio Correa Rodríguez,luis.mauricio.correa.rodriguez.87@empresa.com,28,Hombre,Profesional,Casado,Ventas,Prestación de servicios,21.3,19.5,29-09-2023,1517990.99,166222.1,12.1,5.2,5,1,1,1,8,1.86
+88,Víctor Rodríguez Rincón,victor.rodriguez.rincon.88@empresa.com,22,Mujer,Primaria,Union Libre,Ventas,Tiempo Indefinido,5.4,0.4,18-01-2025,1507465.11,158779.82,9.7,2.0,4,5,5,1,7,3.87
+89,Augusto Juan Vera,augusto.juan.vera.89@empresa.com,27,Mujer,Primaria,Union Libre,Ventas,Prestación de servicios,4.0,0.8,01-03-2025,1557142.98,104696.91,8.9,9.6,5,5,5,5,0,2.56
+90,Nidia Sandra García,nidia.sandra.garcia.90@empresa.com,33,Hombre,Doctorado,Union Libre,Ventas,Tiempo Indefinido,48.0,17.2,22-04-2020,1437011.91,48225.18,11.3,1.9,5,3,2,1,11,3.18
+91,Nataly Jenny Rueda,nataly.jenny.rueda.91@empresa.com,44,Hombre,Doctorado,Divorciado,Agente de citas,Tiempo Indefinido,29.2,1.9,06-02-2023,1578738.08,91535.92,8.3,1.4,2,1,3,3,12,4.96
+92,Duván Ortiz,duvan.ortiz.92@empresa.com,35,Mujer,Profesional,Soltero,PQRS,Tiempo Indefinido,48.0,13.8,13-06-2021,1595927.71,9560.81,11.2,3.5,3,4,4,4,12,2.36
+93,Santiago Herrera,santiago.herrera.93@empresa.com,23,Mujer,Doctorado,Union Libre,Soporte al cliente,Prestación de servicios,41.4,33.2,04-02-2022,1568916.26,15785.4,10.8,8.4,5,3,3,1,2,2.31
+94,Ester Yurani Vega Serna,ester.yurani.vega.serna.94@empresa.com,27,Mujer,Doctorado,Divorciado,Ventas,Prestación de servicios,44.1,15.6,15-11-2021,1431971.03,174007.44,8.8,10.0,3,1,1,4,11,3.05
+95,Gloria Elena Morales Moreno,gloria.elena.morales.moreno.95@empresa.com,41,Hombre,Primaria,Casado,PQRS,Prestación de servicios,10.5,0.5,19-08-2024,1436946.67,155703.07,8.9,4.4,5,1,5,2,14,4.8
+96,Paola Londoño,paola.londoño.96@empresa.com,29,Mujer,Primaria,Casado,Agente de citas,Prestación de servicios,48.0,15.2,28-11-2020,1479237.95,192104.01,6.2,2.7,5,4,5,1,8,4.1
+97,Germán Gallego,german.gallego.97@empresa.com,40,Mujer,Bachillerato,Union Libre,Agente de citas,Prestación de servicios,13.7,2.8,14-05-2024,1450645.68,14810.41,7.4,7.4,1,3,3,1,9,4.57
+98,Felipe Jorge Hoyos Restrepo,felipe.jorge.hoyos.restrepo.98@empresa.com,45,Hombre,Bachillerato,Union Libre,Agente de citas,Tiempo Indefinido,48.0,47.3,12-01-2020,1581913.13,47347.24,10.0,4.2,5,3,4,5,4,3.45
+99,Fabio Javier Guzmán Posada,fabio.javier.guzman.posada.99@empresa.com,20,Hombre,Profesional,Divorciado,Soporte al cliente,Prestación de servicios,1.3,0.7,21-05-2025,1577332.91,164667.88,6.6,9.8,1,4,4,5,11,1.51
+100,Fabio Ángel Hernández,fabio.angel.hernandez.100@empresa.com,44,Hombre,Bachillerato,Divorciado,Agente de citas,Tiempo Indefinido,48.0,39.9,16-03-2021,1527120.43,60824.91,7.3,9.4,2,3,5,3,2,2.0

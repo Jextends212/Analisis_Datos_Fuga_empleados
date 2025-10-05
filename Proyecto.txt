@@ -1,0 +1,177 @@
+* FASES DEL PROYECTO *
+
+Fase 1: Definición del problema
+
+1.1. Identificar el objetivo principal: Predecir y entender la fuga de empleados en un
+Contact Center.
+
+1.2. Determinar el impacto del problema: Altos costos de rotación, tiempo de entrenamiento
+perdido, disminución en la calidad del servicio, etc.
+
+1.3. Establecer métricas clave (KPI’s): Tasa de rotación, tiempo promedio en la empresa,
+nivel de satisfacción, desempeño laboral, ETC.
+
+Fase 2: Recopilación de datos
+
+✅ 2.1. Construir Dataset histórico (fuga de empleados pasada): CSV con registros antiguos
+donde se sabe quién se fue y quién se quedó. 
+
+✅ 2.2. Construir Dataset actual (estado de los empleados vigentes): CSV con la información
+más reciente.
+
+✅ 2.3. Identificar fuentes internas: HR, encuestas de satisfacción, reportes de desempeño,
+asistencia, horas extras, etc.
+
+Fase 3: Preparación de los datos
+
+3.1. ✅ Limpieza de datos: Eliminar duplicados, manejar valores nulos,
+corrección de inconsistencias.
+
+3.2. ✅ Creación de variables: Ejemplo: antigüedad (años), desempeño categorizado, 
+número de faltas, nivel de satisfacción (encuestas).
+
+3.3. ✅ Normalización y codificación: Variables categóricas a numéricas
+(One-Hot Encoding, Label Encoding).
+
+3.4. ✅ División de datasets: Separar entre train y test para el análisis predictivo.
+* dataset_empleados_actuales.xlsx --> test
+* dataset_fuga_empleados.xlsx --> train
+
+Fase 4: Análisis descriptivo
+
+4.1. ✅ Estadística descriptiva: Media, moda, mediana, desviación estándar.
+
+4.2. Visualización: Gráficos de barras, heatmaps de correlación,
+boxplots por área o género.
+
+✅ Demografía y perfil
+Edad vs Attrition
+→ Histograma o KDE para ver si hay rangos de edad más propensos a renunciar.
+
+✅Nivel educativo vs Attrition
+→ Gráfico de barras (proporción de fuga por nivel educativo).
+
+✅Estado civil vs Attrition
+→ Gráfico de barras agrupado (solteros, casados, divorciados).
+
+🔹 2. Antigüedad y permanencia
+
+✅ Meses en área actual vs Attrition
+→ Boxplot o violin plot.
+
+✅Tiempo laborado (meses)
+→ Histograma diferenciado entre los que se fueron y los que no.
+
+🔹 3. Condiciones laborales
+
+✅ Distancia casa-trabajo vs Attrition
+→ Histograma o boxplot (empleados lejos de la oficina más propensos a irse?).
+
+🔹 4. Clima organizacional
+
+✅ Satisfacción laboral vs Attrition
+→ Gráfico de barras (promedios).
+
+✅ Ambiente laboral vs Attrition
+→ Comparación en boxplot.
+
+✅Satisfacción con jefe vs Attrition
+→ Gráfico de barras.
+
+✅ Percepción de crecimiento vs Attrition
+→ Barras o boxplot.
+
+✅ Satisfaccion laboral por area vs Attrition
+→ Boxplot por departamento.
+
+🔹 5. Variables categóricas organizacionales
+
+✅ Departamento vs Attrition
+→ Gráfico de barras (tasa de fuga por departamento).
+
+✅Tipo de contrato vs Attrition
+→ Comparación de barras (temporal vs indefinido).
+---------------------------------------------------------------------------
+
+4.3. Identificación de patrones: ¿Qué variables se relacionan más con la fuga?
+(ejemplo: salario bajo, mucha carga de llamadas).
+
+Se evidencian patrones claros en las variables analizadas, como por ejemplo:
+- Los empleados con calificaciones de clima laboral bajas tienen una mayor tasa de abandono.
+- La antigüedad en el puesto muestra una correlación negativa con la fuga, indicando que los empleados más nuevos son más propensos a irse.
+- El salario tambien juega un papel importante ya que los empleados con salarios sin auxilio de transporte tienden a abandonar la empresa con mayor frecuencia.
+- La distancia entre el hogar y el lugar de trabajo también influye, con empleados que viven más lejos mostrando una mayor tendencia a renunciar.
+- El area con una mayor tasa de abandono es el area de ventas, seguida por el area de agendamiento de citas.
+- Los empleados con edades de 35 años y 40 años presentan una mayor tasa de abandono en comparación con otros grupos etarios.
+- Se eviencia una mayor tasa de rotacion de empleados que tienen un nivel educativo de primaria y doctorado.
+- Ademas los empleados que son divorciados y casados presentan una mayor tasa de abandono en comparación con otros estados civiles.
+- Los empleados que se fueron, en promedio no han superado los 15 meses en la empresa, mientras que los que se quedan tienen una antigüedad promedio de 30 meses.
+   
+Fase 5: Análisis predictivo
+
+5.1. Selección de modelos:
+
+✅ Modelos de clasificación (SVM, XGBoost, Redes Neuronales básicas).
+
+✅ 5.2. Entrenamiento del modelo: Usar dataset histórico
+(con variable objetivo: fuga = 1, no fuga = 0).
+
+5.3.✅ Evaluación de desempeño: Precisión, Recall, F1-Score, Matriz de confusión.
+
+✅ 5.4. Implementación sobre el dataset actual: Predecir qué empleados tienen mayor riesgo
+de fuga.
+
+Fase 6: Interpretación de resultados
+
+6.1. Insights clave:
+
+✅ Factores críticos de fuga
+(ejemplo: bajo salario + alta carga horaria + pocas oportunidades de ascenso).
+
+Grupos de mayor riesgo.
+
+6.2. Recomendaciones: Estrategias para reducir la rotación 
+(bonos, capacitaciones, flexibilidad horaria).
+
+Fase 7: Comunicación de resultados
+
+7.1. Dashboard o reportes en Python (Streamlit/PowerBI/Matplotlib).
+
+7.2. Entrega ejecutiva: Informe con KPIs, visualizaciones y predicciones.
+
+2. Justificación del problema y preguntas de análisis
+
+La fuga de empleados en Contact Centers es un problema recurrente y costoso:
+
+Impacta la productividad (entrenar a nuevos empleados toma tiempo).
+
+Afecta la calidad del servicio al cliente (empleados nuevos suelen cometer más errores).
+
+Genera un costo financiero alto (reclutamiento, selección y capacitación).
+
+Preguntas de análisis descriptivo *Basicas para el problema central*
+
+1. ¿Cuál es la tasa histórica de rotación de empleados en la empresa?
+
+2. ¿Qué departamentos o áreas presentan más fuga de empleados?
+
+3. ¿Existe relación entre la antigüedad y la probabilidad de renuncia?
+
+4. ¿El nivel salarial influye en la decisión de irse?
+
+5. ¿El desempeño bajo está correlacionado con la rotación?
+
+6. ¿El nivel de ausentismo (faltas, retrasos) predice la fuga?
+
+Preguntas de análisis predictivo
+
+1. ¿Podemos predecir qué empleados actuales tienen mayor riesgo de renunciar?
+
+2. ¿Qué variables (edad, salario, desempeño, carga laboral, satisfacción) son más importantes en la predicción de fuga?
+
+3. ¿Qué características tienen en común los empleados que se fueron en los últimos años?
+
+4. Si se ajusta el salario promedio en un 10%, ¿qué impacto tendría en la reducción de la fuga?
+
+5. ¿Existen patrones ocultos que solo se detecten mediante machine learning?
+
