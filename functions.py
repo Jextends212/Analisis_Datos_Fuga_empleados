@@ -4,6 +4,7 @@ import scipy.stats as stats
 import seaborn as sns
 import matplotlib.ticker as mticker
 import numpy as np
+from sklearn.metrics import roc_curve, auc
 
 
 def info_DF(df):
@@ -558,3 +559,33 @@ def plot_feature_importance(model, preprocessor, num_cols=None, cat_cols=None, t
     return feature_names, importances
 
 # --- FIN IGNORE ---
+
+
+'''****************************************************************************************
+Funciones para el modelo, graficas de rendimiento del modelo
+
+*******************************************************************************************'''
+def plot_roc_curve(model, X_test, y_test, model_name="Modelo"):
+    """
+    Genera la curva ROC y calcula el AUC para un modelo.
+    """
+    #Probabilidades de clase positiva
+    y_prob = model.predict_proba(X_test)[:, 1]
+
+    #Calcular puntos de la curva ROC
+    fpr, tpr, thresholds = roc_curve(y_test, y_prob)
+    roc_auc = auc(fpr, tpr)
+
+    #Graficar
+    plt.figure(figsize=(7, 6))
+    plt.plot(fpr, tpr, color="blue", lw=2,
+             label=f"{model_name} (AUC = {roc_auc:.3f})")
+    plt.plot([0, 1], [0, 1], color="gray", linestyle="--")
+    plt.xlim([0.0, 1.0])
+    plt.ylim([0.0, 1.05])
+    plt.xlabel("Tasa de Falsos Positivos (FPR)")
+    plt.ylabel("Tasa de Verdaderos Positivos (TPR)")
+    plt.title(f"Curva ROC - {model_name}")
+    plt.legend(loc="lower right")
+    plt.show()
+

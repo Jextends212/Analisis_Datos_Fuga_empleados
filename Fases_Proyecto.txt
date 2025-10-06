@@ -121,7 +121,7 @@ Fase 5: Análisis predictivo
 ✅ 5.4. Implementación sobre el dataset actual: Predecir qué empleados tienen mayor riesgo
 de fuga.
 
-Fase 6: Interpretación de resultados
+✅ Fase 6: Interpretación de resultados
 
 6.1. Insights clave:
 
@@ -130,48 +130,12 @@ Fase 6: Interpretación de resultados
 
 Grupos de mayor riesgo.
 
-6.2. Recomendaciones: Estrategias para reducir la rotación 
+✅ 6.2. Recomendaciones: Estrategias para reducir la rotación 
 (bonos, capacitaciones, flexibilidad horaria).
 
 Fase 7: Comunicación de resultados
 
-7.1. Dashboard o reportes en Python (Streamlit/PowerBI/Matplotlib).
+✅ 7.1. Dashboard o reportes en Python (Streamlit/PowerBI/Matplotlib).
 
-7.2. Entrega ejecutiva: Informe con KPIs, visualizaciones y predicciones.
-
-2. Justificación del problema y preguntas de análisis
-
-La fuga de empleados en Contact Centers es un problema recurrente y costoso:
-
-Impacta la productividad (entrenar a nuevos empleados toma tiempo).
-
-Afecta la calidad del servicio al cliente (empleados nuevos suelen cometer más errores).
-
-Genera un costo financiero alto (reclutamiento, selección y capacitación).
-
-Preguntas de análisis descriptivo *Basicas para el problema central*
-
-1. ¿Cuál es la tasa histórica de rotación de empleados en la empresa?
-
-2. ¿Qué departamentos o áreas presentan más fuga de empleados?
-
-3. ¿Existe relación entre la antigüedad y la probabilidad de renuncia?
-
-4. ¿El nivel salarial influye en la decisión de irse?
-
-5. ¿El desempeño bajo está correlacionado con la rotación?
-
-6. ¿El nivel de ausentismo (faltas, retrasos) predice la fuga?
-
-Preguntas de análisis predictivo
-
-1. ¿Podemos predecir qué empleados actuales tienen mayor riesgo de renunciar?
-
-2. ¿Qué variables (edad, salario, desempeño, carga laboral, satisfacción) son más importantes en la predicción de fuga?
-
-3. ¿Qué características tienen en común los empleados que se fueron en los últimos años?
-
-4. Si se ajusta el salario promedio en un 10%, ¿qué impacto tendría en la reducción de la fuga?
-
-5. ¿Existen patrones ocultos que solo se detecten mediante machine learning?
+✅ 7.2. Entrega ejecutiva: Informe con KPIs, visualizaciones y predicciones.
 
